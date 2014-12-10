@@ -12,3 +12,5 @@ view commit &bull; a ton of msm ion updates from CAF
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ccbd51a0ec98829e6afa8e472853c05252daad7">view commit &bull;</a> KCAL control: don't let RGB values drop below 50  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/44613103ac51c00b037dd99aee7364ab8daa49fe">view commit &bull;</a> cpufreq: ondemand: update code to Linux v3.18  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9c8fba57489c1d6b25c3ab13528b1c06a2f9b3c5">view commit &bull;</a> cpufreq: Introduce new relation for freq selection  
+
+[beta changelog](http://forum.xda-developers.com/showpost.php?p=57070899&postcount=1)
