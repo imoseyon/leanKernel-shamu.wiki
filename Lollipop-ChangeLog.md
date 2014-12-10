@@ -5,7 +5,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f79cffe7c3723c57f63378de7c2dd58da0de1cb2">view commit &bull;</a> ramdisk: lkconfig: use wakeup_counter instead of active  
 view commit &bull; view commit &bull; updates from CAF on hotplug, pm/sleep, and vidc  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/79bfb9d9d9b8620f44e21e88fb2cb9f0d32e6595">view commit &bull;</a> net: wireless: driver updates from Google  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/757fb74c4b51f31b11bdbc5f2ae948a08dbc9c46">view commit &bull;</a> view commit &bull; updates from CAF on hotplug, pm/sleep, and vidc  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/757fb74c4b51f31b11bdbc5f2ae948a08dbc9c46">view commit &bull;</a> updates from CAF on hotplug, pm/sleep, and vidc  
 view commit &bull; updates from CAF on qcom smd, camera2  
 view commit &bull; updates from CAF on IPC router, peripheral loader, mm, etc.  
 view commit &bull; a ton of msm ion updates from CAF  
