@@ -6,9 +6,9 @@
 view commit &bull; view commit &bull; updates from CAF on hotplug, pm/sleep, and vidc  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/79bfb9d9d9b8620f44e21e88fb2cb9f0d32e6595">view commit &bull;</a> net: wireless: driver updates from Google  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/757fb74c4b51f31b11bdbc5f2ae948a08dbc9c46">view commit &bull;</a> view commit &bull; updates from CAF on hotplug, pm/sleep, and vidc  
-view commit &bull; view commit &bull; updates from CAF on qcom smd, camera2  
-view commit &bull; view commit &bull; updates from CAF on IPC router, peripheral loader, mm, etc.  
-view commit &bull; view commit &bull; a ton of msm ion updates from CAF  
+view commit &bull; updates from CAF on qcom smd, camera2  
+view commit &bull; updates from CAF on IPC router, peripheral loader, mm, etc.  
+view commit &bull; a ton of msm ion updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ccbd51a0ec98829e6afa8e472853c05252daad7">view commit &bull;</a> KCAL control: don't let RGB values drop below 50  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/44613103ac51c00b037dd99aee7364ab8daa49fe">view commit &bull;</a> cpufreq: ondemand: update code to Linux v3.18  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9c8fba57489c1d6b25c3ab13528b1c06a2f9b3c5">view commit &bull;</a> cpufreq: Introduce new relation for freq selection  
