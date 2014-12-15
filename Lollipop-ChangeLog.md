@@ -13,6 +13,7 @@ view commit &bull; random32: update to Linux v3.18
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f21b253699fee06187d649c851f15fea18a50cfc">view commit &bull;</a> ramdisk: change adbd binary to chainfire's patched version  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/388660c7dc300df0e46e1036647915a38a4f33f5">view commit &bull;</a> ramdisk: insignificant updates from stock lrx22c ramdisk  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ce31be107194eca6f00c89c650439788e8b7f501">view commit &bull;</a> msm: kgsl: Remove unused common registers  
+
 **leanKernel v1.0 (12/10/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/4908145a4f50c1bfba0a10d016c0762874c2129d">view commit &bull;</a> ramdisk: enable insecure adb  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f79cffe7c3723c57f63378de7c2dd58da0de1cb2">view commit &bull;</a> ramdisk: lkconfig: use wakeup_counter instead of active  
