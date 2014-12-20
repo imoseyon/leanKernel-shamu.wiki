@@ -8,7 +8,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ff98b9d2abcb47cbb6dfddb16ac9aa01992df17a">view commit &bull;</a> cpufreq: Protect against hotplug in cpufreq_register_driver()  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/4f32e7eaf49b07f184348c297b8eebe969181131">view commit &bull;</a> cpufreq: Return directly in __cpufreq_get if policy is NULL  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/342913cb07c130463b68e2264ebabd78c30bb17e">view commit &bull;</a> Linux 3.10.63  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/38ad5d3...cb84c76">view commit &bull;</a> sound soc updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/f0c284e...cb84c76">view commit &bull;</a> sound soc updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f0c284e58db51a11a5c9b9879862b4d6b57c81e9">view commit &bull;</a> msm: kgsl: Elevate the priority of the thread during adreno start  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/6fcb66b4cab12385162515885592b05b889f695c">view commit &bull;</a> ARM: 8119/1: crypto: sha1: add ARM NEON implementation  
 
