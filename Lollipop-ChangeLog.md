@@ -3,7 +3,7 @@
 **leanKernel v1.2 (12/19/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d1c990740450b61c347776d25c7fc043bd6edbbe">view commit &bull;</a> net: wirelss:bcmdhd revert roaming patch  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/24a397b01515d3fa7b8c9df620bbeae20afa8226">view commit &bull;</a> power: smb135x: bump up 300-400mA for PC/USB charging  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b52768fada43d41ef075896ed4de0cba4a58a5d8">view commit &bull;</a> Revert "gpu: ion: Clarify variable names and comments around heap ids v types"  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b52768fada43d41ef075896ed4de0cba4a58a5d8">view commit &bull;</a> Revert a gpu/ion commit so kernel can compile inline    
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/60b81d2...d971a06">view commit &bull;</a> msm: perf: updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ff98b9d2abcb47cbb6dfddb16ac9aa01992df17a">view commit &bull;</a> cpufreq: Protect against hotplug in cpufreq_register_driver()  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/4f32e7eaf49b07f184348c297b8eebe969181131">view commit &bull;</a> cpufreq: Return directly in __cpufreq_get if policy is NULL  
