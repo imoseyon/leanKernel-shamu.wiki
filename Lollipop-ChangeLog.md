@@ -1,5 +1,11 @@
 [download](http://1drv.ms/1yYL9Ww)   
 
+**leanKernel v1.3 (12/24/14)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/953fe2e...b16dd78">view commit &bull;</a> net: wireless: bcmdhd: driver updates from android repo  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/8544ce2...953fe2e">view commit &bull;</a> SLUB memory allocator: massive update to mainline Linux 3.18  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8544ce292f3107cc6e3367a684da21912c1668ba">view commit &bull;</a> msm_serial_hs: Handle core interrupt irrespective of wakeup interrupt  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/7edb6257122ac0b9cee56be73cb456c87ab9619d">view commit &bull;</a> ramdisk: adjust more selinux policies live  
+
 **leanKernel v1.2 (12/19/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d1c990740450b61c347776d25c7fc043bd6edbbe">view commit &bull;</a> net: wirelss:bcmdhd revert roaming patch  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/24a397b01515d3fa7b8c9df620bbeae20afa8226">view commit &bull;</a> power: smb135x: bump up 300-400mA for PC/USB charging  
