@@ -2,7 +2,7 @@
 
 **leanKernel v1.3 (12/24/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/953fe2e...b16dd78">view commit &bull;</a> net: wireless: bcmdhd: driver updates from android repo  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/8544ce2...953fe2e">view commit &bull;</a> SLUB memory allocator: massive update to mainline Linux 3.18  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/8544ce2...953fe2e">view commit &bull;</a> SLUB memory allocator: massive update to mostly match mainline Linux 3.18  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8544ce292f3107cc6e3367a684da21912c1668ba">view commit &bull;</a> msm_serial_hs: Handle core interrupt irrespective of wakeup interrupt  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7edb6257122ac0b9cee56be73cb456c87ab9619d">view commit &bull;</a> ramdisk: adjust more selinux policies live  
 
