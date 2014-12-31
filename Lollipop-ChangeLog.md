@@ -8,7 +8,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c56f0dc7f2cf774bec8e544d629a5a9d7831f518">view commit &bull;</a> f2fs: updated to "fix missing cold bit during recovery"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/90ecb0eee5378a65301718770a4f1e328dd13b7a">view commit &bull;</a> msm: kgsl: Bump the GPU frequency for long blocks of processing  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/65fd8eb...aa33c7a">view commit &bull;</a> devfreq: msm-adreno-tz GPU governor updates from CAF  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/b5442ed...65fd8eb">view commit &bull;</a> msm: camera: isp: updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/b5442ed...65fd8eb">view commit &bull;</a> msm: camera: updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b5442edc3903dbd4da6d1ab9d1e7f2ab4a82e445">view commit &bull;</a> irq_work: register irq_work_cpu_notify in early init  
 
 **leanKernel v1.3 (12/24/14)**  
