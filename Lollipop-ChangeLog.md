@@ -1,5 +1,16 @@
 [download](http://1drv.ms/1yYL9Ww)   
 
+**leanKernel v1.4 (12/31/14)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c2a14468ee8db47480f2fd8f2e761911b9cd00cd">view commit &bull;</a> ramdisk: supolicy tweaks continued  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2e6df7951e6f813ed7aac10c0a5dcc7b4c3641a7">view commit &bull;</a> msm: kgsl: Keep the GPU from going into a slumber after a touch event  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/3eebb1cf2e1c44aa83941722bb31df960beebbfd">view commit &bull;</a> msm: kgsl: Wake up GPU only for touch events  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4c9c587aa9a78087e58a8d5b0f1d25cedab86c9e">view commit &bull;</a> ramdisk: more selinux tweaks  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c56f0dc7f2cf774bec8e544d629a5a9d7831f518">view commit &bull;</a> f2fs: updated to "fix missing cold bit during recovery"  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/90ecb0eee5378a65301718770a4f1e328dd13b7a">view commit &bull;</a> msm: kgsl: Bump the GPU frequency for long blocks of processing  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/65fd8eb...aa33c7a">view commit &bull;</a> devfreq: msm-adreno-tz GPU governor updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/b5442ed...65fd8eb">view commit &bull;</a> msm: camera: isp: updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b5442edc3903dbd4da6d1ab9d1e7f2ab4a82e445">view commit &bull;</a> irq_work: register irq_work_cpu_notify in early init  
+
 **leanKernel v1.3 (12/24/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/953fe2e...b16dd78">view commit &bull;</a> net: wireless: bcmdhd: driver updates from android repo  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/8544ce2...953fe2e">view commit &bull;</a> SLUB memory allocator: massive update to mostly match mainline Linux 3.18  
