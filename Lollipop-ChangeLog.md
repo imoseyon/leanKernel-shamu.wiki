@@ -1,5 +1,15 @@
 [download](http://1drv.ms/1yYL9Ww)   
 
+**leanKernel v1.5 (1/3/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/10e0464d0cf81dc0c643605d236cac5092f9a8c1">view commit &bull;</a> smd: perform SMD channel scanning synchronously at probe
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/0f0809fd7aed1c961f808a7e99abc10d5c525eec">view commit &bull;</a> ramdisk: lkconfig: add support for wake gesture control
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2f30f4b29f7c4522cde068c6c82673c0635c5c84">view commit &bull;</a> wake_gestures: use system_wq instead of dedicated, avoid resource waste
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/cb1c0d26d9457e3be4818c2599ff4b17dc6ca2fe">view commit &bull;</a> wake_gestures: restore stock behavior (no vib) when using stock dt2w
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/517af0d3...28dbee07">view commit &bull;</a> qseecom/sched: updates and fixes from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/76158fa0241af62a935e7acfd6b28c84870abfbb">view commit &bull;</a> lowmemorykiller: enhance debug information  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/83e635d...1e29f41">view commit &bull;</a> various updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/eeacbea...17ca23a">view commit &bull;</a> Wake gestures control from flar2    
+
 **leanKernel v1.4 (12/31/14)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c2a14468ee8db47480f2fd8f2e761911b9cd00cd">view commit &bull;</a> ramdisk: supolicy tweaks continued  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2e6df7951e6f813ed7aac10c0a5dcc7b4c3641a7">view commit &bull;</a> msm: kgsl: Keep the GPU from going into a slumber after a touch event  
