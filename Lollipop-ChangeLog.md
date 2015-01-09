@@ -4,7 +4,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/34a28e62ddac4bba411c36025869215a92763172">view commit &bull;</a> wake_gestures: honor user set vibe strength for dt2w  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/93fd0e3...cb7b9a4">view commit &bull;</a> msm: camera and kgsl fixes from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/93fd0e376223a9617c5ee6c8a8d21e5f30ead46e">view commit &bull;</a> net: wireless: bcmdhd: Fix watchdog bark issue  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/275e9da3...3e87e972">view commit &bull;</a> msm: mdss: fixes from CAF adapted for shamu  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/275e9da3...3e87e972">view commit &bull;</a> msm: mdss: display driver fixes from CAF adapted for shamu  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a8a1500dfa95d9fcd04d3429a79a7efa4a4f0e91">view commit &bull;</a> ramdisk: selinux: more fixes  
 
 **leanKernel v1.5 (1/3/15)**  
