@@ -1,5 +1,12 @@
 [download](http://1drv.ms/1yYL9Ww)   
 
+**leanKernel v1.7 (1/12/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/10afcb5e60c770af52bc393714311290f9ac632c">view commit &bull;</a> drv2605: vibe strength control  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/5b382409...3236ed85">view commit &bull;</a> mdss/cpufreq/vidc/pm/asoc/serial_hs: Various fixes & optimizations from CAF adapted for shamu (fully up-to-date with CAF now)   
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/4a6c48aa...5b382409">view commit &bull;</a> net: wireless: bcmdhd: updates from google  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4a6c48aa4f864565d65b085e6a5c6d3fef49fb0e">view commit &bull;</a> Linux 3.10.64  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ec910384db7bef427b3fddf4b69ac4a25031f7b0">view commit &bull;</a> ramdisk: lkconfig: wakelocks - we care more about total time spent  
+
 **leanKernel v1.6 (1/8/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/34a28e62ddac4bba411c36025869215a92763172">view commit &bull;</a> wake_gestures: honor user set vibe strength for dt2w  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/93fd0e3...cb7b9a4">view commit &bull;</a> msm: camera and kgsl fixes from CAF  
