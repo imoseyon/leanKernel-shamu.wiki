@@ -8,7 +8,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/656a2c41fd455e29e4f4d68fdd1ea1197e42b9e8">view commit &bull;</a> ramdisk: lkconfig: add option to drop caches to free up RAM for apps  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/8e8e453...98e01d15">view commit &bull;</a> cpufreq: governor: code updated to Linux v3.19-rc4  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8e8e453b71e4767320f3383c4d3a97ca85a29990">view commit &bull;</a> cpufreq: interactive: do not remove sysfs nodes during governor exit  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/43666d60e6838d994409f9066efebc43b52f893f">view commit &bull;</a> ramdisk: restorecon governor sysfs nodes to u:object_r:sysfs_devices_system_cpu:s0  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/43666d60e6838d994409f9066efebc43b52f893f">view commit &bull;</a> ramdisk: fix cpufreq governor sysfs node selinux contexts  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d3dbe8fd9b7558ae70d427f1561b753cb7bf40bf">view commit &bull;</a> f2fs: updated to "pids_lock can be static"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/85b58e4...da6c5729">view commit &bull;</a> qseecom: completely sync'ed with CAF  
 
