@@ -1,5 +1,17 @@
 [download](http://1drv.ms/1yYL9Ww)   
 
+**leanKernel v1.8 (1/17/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/d815dcfcc73b2bb6860f1a22bb2210ee5ce4296e">view commit &bull;</a> ramdisk: reclaim a bit more memory for apps from dir/file caches  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/10e43d26607472492f9dad088c778c050ff6a0b8">view commit &bull;</a> Linux 3.10.65  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/0ccf74715777c14c823a6c581219522b6465ee4a">view commit &bull;</a> ramdisk: more selinux fixes including CM theme engine fix  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/6890a824464174f59a11bc988d9021994b24820f">view commit &bull;</a> selinux: add force_audit sysfs node to enable logging of dontaudit  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/656a2c41fd455e29e4f4d68fdd1ea1197e42b9e8">view commit &bull;</a> ramdisk: lkconfig: add option to drop caches to free up RAM for apps  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/8e8e453...98e01d15">view commit &bull;</a> cpufreq: governor: code updated to Linux v3.19-rc4  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8e8e453b71e4767320f3383c4d3a97ca85a29990">view commit &bull;</a> cpufreq: do not remove sysfs nodes during governor exit  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/43666d60e6838d994409f9066efebc43b52f893f">view commit &bull;</a> ramdisk: restorecon governor sysfs nodes to u:object_r:sysfs_devices_system_cpu:s0  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/d3dbe8fd9b7558ae70d427f1561b753cb7bf40bf">view commit &bull;</a> f2fs: updated to "pids_lock can be static"  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/85b58e4...da6c5729">view commit &bull;</a> qseecom: completely sync'ed with CAF  
+
 **leanKernel v1.7 (1/12/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/10afcb5e60c770af52bc393714311290f9ac632c">view commit &bull;</a> drv2605: vibe strength control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/5b382409...3236ed85">view commit &bull;</a> mdss/cpufreq/vidc/pm/asoc/serial_hs: Various fixes & optimizations from CAF adapted for shamu (fully up-to-date with CAF now)   
