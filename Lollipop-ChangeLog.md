@@ -4,10 +4,10 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/040061c51643d4a60de904b8593cdcdf349fb4d5">view commit &bull;</a> ramdisk: lkconfig: symlink to "lk" for less typing  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2a028621e8e118079f09e787bbbd7af41cf7788e">view commit &bull;</a> lkconfig: major refactoring to make script more robust  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c2022c426262bfae9bf0a01defeda4ac38df76d6">view commit &bull;</a> lkconfig: add vibe strength and cpu scheduler powersaving options  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/efa827e1...4c065d8a">view commit &bull;</a> sched: introduce power aware cpu scheduler  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/0acfdc4cb32e6506a2dfed47e253ba8cc152882c">view commit &bull;</a> ramdisk: more selinux denials mitigated  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/162dc9ef...5f45c94b">view commit &bull;</a> sched/fair: cherry picked interesting commits from Linaro  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/0f9b2175...162dc9ef">view commit &bull;</a> msm: pcie: sync completely to CAF  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/efa827e1...4c065d8a">view commit &bull;</a> sched: introduce power aware cpu scheduler  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/126be5b1...efa827e1">view commit &bull;</a> Sync kgsl/gpu code fully to CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d123d550...126be5b1">view commit &bull;</a> mdss/vidc/pinctrl updates from CAF  
 
