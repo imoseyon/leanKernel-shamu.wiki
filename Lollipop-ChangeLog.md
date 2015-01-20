@@ -9,7 +9,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/0acfdc4cb32e6506a2dfed47e253ba8cc152882c">view commit &bull;</a> ramdisk: more selinux denials mitigated  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/162dc9ef...5f45c94b">view commit &bull;</a> sched/fair: cherry picked interesting commits from Linaro  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/0f9b2175...162dc9ef">view commit &bull;</a> msm: pcie: sync completely to CAF  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/126be5b1...efa827e1">view commit &bull;</a> Sync kgsl/gpu code fully to CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/126be5b1...efa827e1">view commit &bull;</a> sync kgsl/gpu code fully to CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d123d550...126be5b1">view commit &bull;</a> mdss/vidc/pinctrl updates from CAF  
 
 **leanKernel v1.8 (1/17/15)**  
