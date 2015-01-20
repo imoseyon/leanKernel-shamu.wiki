@@ -11,6 +11,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/0f9b2175...162dc9ef">view commit &bull;</a> msm: pcie: sync completely to CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/126be5b1...efa827e1">view commit &bull;</a> sync kgsl/gpu code fully to CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d123d550...126be5b1">view commit &bull;</a> mdss/vidc/pinctrl updates from CAF  
+view commit &bull; updated toolchain to Linaro 2015.01 (christopher83)  
 
 **leanKernel v1.8 (1/17/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d815dcfcc73b2bb6860f1a22bb2210ee5ce4296e">view commit &bull;</a> ramdisk: reclaim a bit more memory for apps from dir/file caches  
