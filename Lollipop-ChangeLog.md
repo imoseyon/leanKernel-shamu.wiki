@@ -24,7 +24,7 @@ view commit &bull; updated toolchain to Linaro 2015.01 (christopher83)
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d3dbe8fd9b7558ae70d427f1561b753cb7bf40bf">view commit &bull;</a> f2fs: updated to "pids_lock can be static"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/85b58e4...da6c5729">view commit &bull;</a> qseecom: completely sync'ed with CAF  
 
-**leanKernel v1.7 (1/12/15)**  
+**leanKernel [v1.7](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58125730) (1/12/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/10afcb5e60c770af52bc393714311290f9ac632c">view commit &bull;</a> drv2605: vibe strength control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/5b382409...3236ed85">view commit &bull;</a> mdss/cpufreq/vidc/pm/asoc/serial_hs: Various fixes & optimizations from CAF adapted for shamu (fully up-to-date with CAF now)   
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/4a6c48aa...5b382409">view commit &bull;</a> net: wireless: bcmdhd: updates from google  
