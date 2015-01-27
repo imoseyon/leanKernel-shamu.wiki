@@ -12,7 +12,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d123d550...126be5b1">view commit &bull;</a> mdss/vidc/pinctrl updates from CAF  
 view commit &bull; updated toolchain to Linaro 2015.01 (christopher83)  
 
-**leanKernel v1.8 (1/17/15)**  
+**leanKernel [v1.8](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58238437) (1/17/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d815dcfcc73b2bb6860f1a22bb2210ee5ce4296e">view commit &bull;</a> ramdisk: reclaim a bit more memory for apps from dir/file caches  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/10e43d26607472492f9dad088c778c050ff6a0b8">view commit &bull;</a> Linux 3.10.65  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/0ccf74715777c14c823a6c581219522b6465ee4a">view commit &bull;</a> ramdisk: more selinux fixes including CM theme engine fix  
