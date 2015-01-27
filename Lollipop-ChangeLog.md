@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel v1.9 (1/20/15)**  
+**leanKernel [v1.9](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58313978) (1/20/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8b991ea690f9f3eee828dd8834d7692a285d7ea1">view commit &bull;</a> ramdisk: selinux: support CM theme engine better  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/040061c51643d4a60de904b8593cdcdf349fb4d5">view commit &bull;</a> ramdisk: lkconfig: symlink to "lk" for less typing  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2a028621e8e118079f09e787bbbd7af41cf7788e">view commit &bull;</a> lkconfig: major refactoring to make script more robust  
