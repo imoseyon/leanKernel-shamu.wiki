@@ -1,5 +1,8 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel v1.10.1 (1/29/15)**
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/17b9c4bc0098d25af602f7f4db06990e49ff958e">view commit &bull;</a> Revert binder commit from android to fix stutter  
+
 **leanKernel [v1.10](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58494154) (1/28/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5b2869790ac4d850ba7dbd747b321bda8f96fd0">view commit &bull;</a> Linux 3.10.66  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/61b92a5f40ca7cef29e6515edf984d9c079829d5">view commit &bull;</a> ramdisk: lkconfig: add option to enable/disable smb135x wakelock  
