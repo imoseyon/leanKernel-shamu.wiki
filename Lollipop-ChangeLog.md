@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.9]() (1/20/15)**  
+**leanKernel [v1.10]() (1/28/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5b2869790ac4d850ba7dbd747b321bda8f96fd0">view commit &bull;</a> Linux 3.10.66  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/61b92a5f40ca7cef29e6515edf984d9c079829d5">view commit &bull;</a> ramdisk: lkconfig: add option to enable/disable smb135x wakelock  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c3a8e18768d772c3f743eab199f9f4224bba5a53">view commit &bull;</a> power: sysfs node to disable/enable smb135x wakelock  
