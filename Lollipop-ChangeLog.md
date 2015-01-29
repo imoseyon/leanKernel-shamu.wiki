@@ -11,7 +11,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/60d641d31ef516ea52adac583ac29b909e5138f4">view commit &bull;</a> msm: camera: updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/7b6cdfa...260eac71">view commit &bull;</a> kthread: sync'ed to Linux 3.19  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d9819f12...07afbad">view commit &bull;</a> selinux: various updates  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/66b1d9948249147d64fb77464be471cc8ce60917">view commit &bull;</a> Merge pull from Euphoria-OS to add Faux sound  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/66b1d9948249147d64fb77464be471cc8ce60917">view commit &bull;</a> Merge pull-request from Euphoria-OS to add Faux sound  
 
 **leanKernel [v1.9](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58313978) (1/20/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8b991ea690f9f3eee828dd8834d7692a285d7ea1">view commit &bull;</a> ramdisk: selinux: support CM theme engine better  
