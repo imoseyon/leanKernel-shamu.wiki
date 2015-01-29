@@ -2,6 +2,7 @@
 
 **leanKernel v1.10.1 (1/29/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/014a1ef">view commit &bull;</a> Revert binder commit from android to fix stutter  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/723464e">view commit &bull;</a> defconfig: remove more DEBUG stuff  
 
 **leanKernel [v1.10](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58494154) (1/28/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5b2869790ac4d850ba7dbd747b321bda8f96fd0">view commit &bull;</a> Linux 3.10.66  
