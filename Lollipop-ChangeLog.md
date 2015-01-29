@@ -1,5 +1,17 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5b2869790ac4d850ba7dbd747b321bda8f96fd0">view commit &bull;</a> Linux 3.10.66  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/61b92a5f40ca7cef29e6515edf984d9c079829d5">view commit &bull;</a> ramdisk: lkconfig: add option to enable/disable smb135x wakelock  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c3a8e18768d772c3f743eab199f9f4224bba5a53">view commit &bull;</a> power: sysfs node to disable/enable smb135x wakelock  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4551c573a75c841a34723e47da8670d6947bc90e">view commit &bull;</a> timer: make deferrable cpu unbound timers really not bound to a cpu (CAF)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/f68f262d6658d42c2e9f6c95139e9098af692de5">view commit &bull;</a> msm: mdss: increase mdp core clock to match panel pixel clock (CAF)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/079ad4c9b57518f434078ef2187ca701b90809f8">view commit &bull;</a> Fix cores going into low powered mode getting unclocked errors (CAF)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1d37241a3073ddfca12a7d0b6694055e04feb8cc">view commit &bull;</a> f2fs: updatd to "update memory footprint information"  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/60d641d31ef516ea52adac583ac29b909e5138f4">view commit &bull;</a> msm: camera: updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/7b6cdfa...260eac71">view commit &bull;</a> kthread: sync'ed to Linux 3.19  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/d9819f12...07afbad">view commit &bull;</a> selinux: various updates  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/66b1d9948249147d64fb77464be471cc8ce60917">view commit &bull;</a> Merge pull from Euphoria-OS to add Faux sound  
+
 **leanKernel [v1.9](http://forum.xda-developers.com/nexus-6/orig-development/kernel-leankernel-minimalistic-kernel-t2954316/post58313978) (1/20/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8b991ea690f9f3eee828dd8834d7692a285d7ea1">view commit &bull;</a> ramdisk: selinux: support CM theme engine better  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/040061c51643d4a60de904b8593cdcdf349fb4d5">view commit &bull;</a> ramdisk: lkconfig: symlink to "lk" for less typing  
