@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel v1.10.1 (1/29/15)**  
+**leanKernel [v1.10.1](http://forum.xda-developers.com/showpost.php?p=58514554&postcount=1950) (1/29/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/014a1ef">view commit &bull;</a> Revert binder commit from android to fix stutter  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/723464e">view commit &bull;</a> defconfig: remove more DEBUG stuff  
 
