@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.11]() (2/2/15)**  
+**leanKernel [v1.11](http://forum.xda-developers.com/showpost.php?p=58593580&postcount=2044) (2/2/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/1e70784854ce3b99b06466baa72fdf80e776ab61">view commit &bull;</a> ramdisk: add leanKernel core control configurator  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/965f8c0c4a7eb565886f53ab3c64dc7d071cd50e">view commit &bull;</a> Linux 3.10.67  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/efd81ef...a1799de2">view commit &bull;</a> Various updates from CAF: camera, mdss, mmc & regulator  
