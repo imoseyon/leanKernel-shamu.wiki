@@ -1,5 +1,10 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v1.11]() (2/2/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1e70784854ce3b99b06466baa72fdf80e776ab61">view commit &bull;</a> ramdisk: add leanKernel core control configurator  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/965f8c0c4a7eb565886f53ab3c64dc7d071cd50e">view commit &bull;</a> Linux 3.10.67  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/efd81ef...a1799de2">view commit &bull;</a> Various updates from CAF: camera, mdss, mmc & regulator  
+
 **leanKernel [v1.10.1](http://forum.xda-developers.com/showpost.php?p=58514554&postcount=1950) (1/29/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/014a1ef">view commit &bull;</a> Revert binder commit from android to fix stutter  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/723464e">view commit &bull;</a> defconfig: remove more DEBUG stuff  
