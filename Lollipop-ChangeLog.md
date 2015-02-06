@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.12]() (2/5/15)**  
+**leanKernel [v1.12](http://forum.xda-developers.com/showpost.php?p=58667814&postcount=2177) (2/5/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/38cb03c4b1a46dc3dc040b9a0715dc25c7abdabe">view commit &bull;</a> Revert CAF camera commit that caused reboots  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9863b007eb5690c969005c9d8535a903623840ba">view commit &bull;</a> ramdisk: lkconfig: enable/disable faux sound control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8fdb6bd680c18ad591fb5e913b832ff1aa5635b0">view commit &bull;</a> faux soundcontrol: disable by default, enable via sysfs  
