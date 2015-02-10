@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.13]() (2/10/15)**  
+**leanKernel [v1.13](http://forum.xda-developers.com/showpost.php?p=58765386&postcount=2328) (2/10/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/31939ce9df31e49215b742ac5d54dc00de600043">view commit &bull;</a> ramdisk: selinux fix for viper4droid  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/05419a50...285fafeb">view commit &bull;</a> vidc and rps updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/05419a5007e376f9a90070f3425c4edf2b017b30">view commit &bull;</a> Linux 3.10.68  
