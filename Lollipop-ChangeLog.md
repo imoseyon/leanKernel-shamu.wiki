@@ -1,5 +1,12 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v1.13]() (2/10/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/31939ce9df31e49215b742ac5d54dc00de600043">view commit &bull;</a> ramdisk: selinux fix for viper4droid  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/05419a50...285fafeb">view commit &bull;</a> vidc and rps updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/05419a5007e376f9a90070f3425c4edf2b017b30">view commit &bull;</a> Linux 3.10.68  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/7bc56425efdbdf87a4362b1731ddb44b0a1b3b44">view commit &bull;</a> ramdisk: lkconfig: add option to control sensor_ind wakelock  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b19393c2815c4e0bcd2a3acf9f90506c887014bd">view commit &bull;</a> power: disable sensor_ind wakeup source activation via sysfs  
+
 **leanKernel [v1.12](http://forum.xda-developers.com/showpost.php?p=58667814&postcount=2177) (2/5/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/38cb03c4b1a46dc3dc040b9a0715dc25c7abdabe">view commit &bull;</a> Revert CAF camera commit that caused reboots  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9863b007eb5690c969005c9d8535a903623840ba">view commit &bull;</a> ramdisk: lkconfig: enable/disable faux sound control  
