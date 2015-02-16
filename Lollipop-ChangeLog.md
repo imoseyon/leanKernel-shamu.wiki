@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.13]() (2/16/15)**  
+**leanKernel [v1.14]() (2/16/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/5d4acbfb4df28fbbdbaafbfb431d991f8236c273">view commit &bull;</a> ramdisk: lkconfig: add cpu frequency control options  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/db7fb0f4d860451de5e0576e7559d8fa358567d7">view commit &bull;</a> ramdisk: lkconfig: add controls for wlan_rx and msm_hsic wakelocks  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ef07e7d5a7e6b132d15a7338b178b57d366747cb">view commit &bull;</a> ramdisk: add init support and lkconfig option to set SELinux mode  
