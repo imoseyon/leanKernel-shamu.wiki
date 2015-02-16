@@ -1,5 +1,14 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v1.13]() (2/16/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/5d4acbfb4df28fbbdbaafbfb431d991f8236c273">view commit &bull;</a> ramdisk: lkconfig: add cpu frequency control options  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/db7fb0f4d860451de5e0576e7559d8fa358567d7">view commit &bull;</a> ramdisk: lkconfig: add controls for wlan_rx and msm_hsic wakelocks  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ef07e7d5a7e6b132d15a7338b178b57d366747cb">view commit &bull;</a> ramdisk: add init support and lkconfig option to set SELinux mode  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c1d40be64a40e97123d2de16c5a2839a9fa86403">view commit &bull;</a> ramdisk: fix up selinux permissions for sensors.qcom and more  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/9f732098...fea48d7">view commit &bull;</a> hsic: introduce user configurable timeout for msm_hsic_host wakelock  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/9f73209805935e1260ac050230f293a01cbed792">view commit &bull;</a> bcmdhd: reduce rx wakelock timeout via sysfs node  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/7fb2ea46...9145faaf">view commit &bull;</a> ext4: updates from mainline Linux  
+
 **leanKernel [v1.13](http://forum.xda-developers.com/showpost.php?p=58765386&postcount=2328) (2/10/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/31939ce9df31e49215b742ac5d54dc00de600043">view commit &bull;</a> ramdisk: selinux fix for viper4droid  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/05419a50...285fafeb">view commit &bull;</a> vidc and rps updates from CAF  
