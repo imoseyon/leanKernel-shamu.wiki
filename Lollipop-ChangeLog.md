@@ -3,7 +3,6 @@
 **leanKernel [v1.15]() (2/20/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d719111f...591d6b7">view commit &bull;</a> msm: mdss: switch KCAL pp (RGB control, etc) implementation to savoca's  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d719111f9179c39b45202db3c8520b94de90b1eb">view commit &bull;</a> ramdisk: support franco app profiles with some basic entries  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/aa959e8f371565a03dd16f56f1981f4b7fc6e273">view commit &bull;</a> ramdisk: lkconfig: handle some error conditions better  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7a0b27bf22d43d89a58a8273da6ff40ba3136521">view commit &bull;</a> f2fs: updated to "support fs shutdown"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a5dfb8d9cdff6d2d77e586d675bac2c6d8fa6997">view commit &bull;</a> kgsl: fix gpu crash when selecting ondemand  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8501ff58c3f8bb8bff8acede69d12195d6abbe72">view commit &bull;</a> bcmdhd: add 5GHz compatibility (thanks to yank555.lu)    
