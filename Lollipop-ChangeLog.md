@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v1.16]() (2/27/15)**  
+**leanKernel [v1.16](http://forum.xda-developers.com/showpost.php?p=59131499&postcount=3068) (2/27/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/e99782c...0501641">view commit &bull;</a> slub: fixes from Linux 4.0  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/e99782c46992a6756bc2270db27b9cf94372707d">view commit &bull;</a> ramdisk: lkconfig: add options for advanced kcal control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f937b855f6f9a04537fb62d77ae03dcbd3f53df7">view commit &bull;</a> ramdisk: selinux tweak - prevent some apps from crashing  
