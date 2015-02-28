@@ -1,5 +1,13 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v1.16]() (2/27/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e99782c...0501641">view commit &bull;</a> slub: fixes from Linux 4.0  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e99782c46992a6756bc2270db27b9cf94372707d">view commit &bull;</a> ramdisk: lkconfig: add options for advanced kcal control  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/f937b855f6f9a04537fb62d77ae03dcbd3f53df7">view commit &bull;</a> ramdisk: selinux tweak - prevent some apps from crashing  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/7e8ebf46f...561a0239">view commit &bull;</a> various updates from CAF: mdss, qdsp6, vidc, mmc, hrtimer, etc.  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/279c055...7e8ebf46f">view commit &bull;</a> msm: thermal: updates from CAF  
+view commit &bull; Updated toolchain to Linaro 2015.02 (christopher83)  
+
 **leanKernel [v1.15](http://forum.xda-developers.com/showpost.php?p=58999406&postcount=2830) (2/21/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/d719111f...10dbe53">view commit &bull;</a> msm: mdss: switch KCAL pp (RGB control, etc) implementation to savoca's  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d719111f9179c39b45202db3c8520b94de90b1eb">view commit &bull;</a> ramdisk: support franco app profiles with some basic entries  
