@@ -1,5 +1,5 @@
 [download](http://1drv.ms/1yYL9Ww)  
-**leanKernel [v1.17]() (3/10/15)**  
+**leanKernel [v1.17](http://forum.xda-developers.com/showpost.php?p=59346923&postcount=3294) (3/10/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ea7b75b479617d0f8b275d9c2e3ef73a922da85">view commit &bull;</a> wake_gestures: disable during phone calls via ASoC/qdsp6v2  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/2f253283...c3b48296d6873037e1e238863b11642c5d788758">view commit &bull;</a> defconfig: remove unused kernel components, and also reduce memory footprint    
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b7d668a02092720c3931efe9e69c85edee7f7f50">view commit &bull;</a> Linux 3.10.71  
