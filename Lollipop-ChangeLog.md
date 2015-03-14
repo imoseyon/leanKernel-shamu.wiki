@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v2.0]() (3/13/15)**  
+**leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/72e03c119863ff83e9b1251b4f94f024d1177ba6">view commit &bull;</a> ramdisk: lkconfig: simple mpdecision control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91849b..ed89024">view commit &bull;</a> Revert tweaks to reduce cache to give more RAM to apps, because 5.0 fixed memory leak issues? Right?  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/c64b8c9...e91849b">view commit &bull;</a> Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov"  
