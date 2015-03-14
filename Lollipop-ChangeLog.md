@@ -2,7 +2,7 @@
 
 **leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15) -- Lollipop 5.1**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/72e03c119863ff83e9b1251b4f94f024d1177ba6">view commit &bull;</a> ramdisk: lkconfig: simple mpdecision control  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91849b..ed89024">view commit &bull;</a> Revert tweaks to reduce cache to give more RAM to apps, because 5.1 fixed memory leak issues? Right?  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91849b...ed89024">view commit &bull;</a> Revert tweaks to reduce cache to give more RAM to apps, because 5.1 fixed memory leak issues? Right?  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/c64b8c9...e91849b">view commit &bull;</a> Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c64b8c9796f737b6b3c8cc523813b893747304aa">view commit &bull;</a> ramdisk: fstab: support f2fs for data/cache and don't force encrypt  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f8970622be036f8cea2a392ce5c87c41e6464482">view commit &bull;</a> ramdisk: remove lkconfig core control (for now)  
