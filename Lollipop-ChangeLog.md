@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15)**  
+**leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15) -- Lollipop 5.1**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/72e03c119863ff83e9b1251b4f94f024d1177ba6">view commit &bull;</a> ramdisk: lkconfig: simple mpdecision control  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91849b..ed89024">view commit &bull;</a> Revert tweaks to reduce cache to give more RAM to apps, because 5.0 fixed memory leak issues? Right?  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/c64b8c9...e91849b">view commit &bull;</a> Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov"  
@@ -11,7 +11,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/5c0303203ba35756c8b72c58a7deec6bf99f2cc5">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-lollipop-mr1' into lk-lp-mr1  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/855a563d634a9e206bcc5031dca8f637795111ec">view commit &bull;</a> wake_gestures: try another hook for disabling gestures  
 
-**leanKernel [v1.17](http://forum.xda-developers.com/showpost.php?p=59346923&postcount=3294) (3/10/15)**  
+**leanKernel [v1.17](http://forum.xda-developers.com/showpost.php?p=59346923&postcount=3294) (3/10/15) -- Lollipop 5.0.x **  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ea7b75b479617d0f8b275d9c2e3ef73a922da85">view commit &bull;</a> wake_gestures: disable during phone calls via ASoC/qdsp6v2  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/2f253283...c3b48296d6873037e1e238863b11642c5d788758">view commit &bull;</a> defconfig: remove unused kernel components, and also reduce memory footprint    
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b7d668a02092720c3931efe9e69c85edee7f7f50">view commit &bull;</a> Linux 3.10.71  
