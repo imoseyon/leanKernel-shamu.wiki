@@ -1,4 +1,16 @@
 [download](http://1drv.ms/1yYL9Ww)  
+
+**leanKernel [v2.0]() (3/13/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/72e03c119863ff83e9b1251b4f94f024d1177ba6">view commit &bull;</a> ramdisk: lkconfig: simple mpdecision control  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91849b..ed89024">view commit &bull;</a> Revert tweaks to reduce cache to give more RAM to apps, because 5.0 fixed memory leak issues. Right?  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/c64b8c9...e91849b">view commit &bull;</a> Revert "cpufreq: force cpuN policy to match cpu0 when changing freq or gov"
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c64b8c9796f737b6b3c8cc523813b893747304aa">view commit &bull;</a> ramdisk: fstab: support f2fs for data/cache and don't force encrypt  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/f8970622be036f8cea2a392ce5c87c41e6464482">view commit &bull;</a> ramdisk: remove lkconfig core control (for now)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/06fb42fc2b606137207c4587decfdbbb113a2c8d">view commit &bull;</a> ramdisk: some selinux tweaks  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b86b5da60cb648efd86b0be71e9cc282c13ed9b9">view commit &bull;</a> ramdisk: stock lmy47d merged without CM stuff  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/5c0303203ba35756c8b72c58a7deec6bf99f2cc5">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-lollipop-mr1' into lk-lp-mr1  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/855a563d634a9e206bcc5031dca8f637795111ec">view commit &bull;</a> wake_gestures: try another hook for disabling gestures  
+
 **leanKernel [v1.17](http://forum.xda-developers.com/showpost.php?p=59346923&postcount=3294) (3/10/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ea7b75b479617d0f8b275d9c2e3ef73a922da85">view commit &bull;</a> wake_gestures: disable during phone calls via ASoC/qdsp6v2  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/2f253283...c3b48296d6873037e1e238863b11642c5d788758">view commit &bull;</a> defconfig: remove unused kernel components, and also reduce memory footprint    
