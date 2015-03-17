@@ -5,6 +5,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/714af7012c19d485974bf370e57f2159132b6d56">view commit &bull;</a> Revert "power: disable sensor_ind wake source by default"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/40a3ca8d...fa3d68b5">view commit &bull;</a> Wake gestures: revert audio driver call detection changes in favor of flar2's method  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/c4b8375...40a3ca8d">view commit &bull;</a> Updates from CAF and google: mmc/smd/mdss/mm  
+view commit &bull; Updated toolchain to Linaro 2015.03 (christopher83)  
 
 **leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15) -- Lollipop 5.1**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/72e03c119863ff83e9b1251b4f94f024d1177ba6">view commit &bull;</a> ramdisk: lkconfig: simple mpdecision control  
