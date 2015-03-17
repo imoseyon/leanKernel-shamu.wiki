@@ -3,7 +3,7 @@
 **leanKernel [v2.1]() (3/16/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/17be5d523bb6b55fdc1d81263f5d54b35c0b15f2">view commit &bull;</a> ramdisk: incorporate custom rom selinux stuff  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/714af7012c19d485974bf370e57f2159132b6d56">view commit &bull;</a> Revert "power: disable sensor_ind wake source by default"  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/40a3ca8d..fa3d68b5">view commit &bull;</a> Wake gestures: revert audio driver call detection changes in favor of flar2's method  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/40a3ca8d...fa3d68b5">view commit &bull;</a> Wake gestures: revert audio driver call detection changes in favor of flar2's method  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/c4b8375...40a3ca8d">view commit &bull;</a> Updates from CAF and google: mmc/smd/mdss/mm  
 
 **leanKernel [v2.0](http://forum.xda-developers.com/showpost.php?p=59428788&postcount=3399) (3/13/15) -- Lollipop 5.1**  
