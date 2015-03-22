@@ -1,5 +1,13 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v2.2]() (3/22/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/0f304d4940d5935c2888eefcbbab7d05ec3ed05e">view commit &bull;</a> Linux 3.10.72  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/958d18d430d7a339c5dcc8dcee14540a0df11351">view commit &bull;</a> ramdisk: lkconfig: add option min/max freq change prevention  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/53bd6355e50983a8fc828db6b4f2f5a6d8e4e1e6">view commit &bull;</a> cpufreq: prevent min/max freq changes in kernel space via sysfs  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/7ea1119...242fdfce">view commit &bull;</a> Revert back to my code for disable wake gestures during phone calls"  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/7ea111908556ce6eabfa402a648fe2edf05416f7">view commit &bull;</a> usb: ks_bridge: disable debugging by default  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8bdf5629906a6d6c7a14e023157ae128279f7ea0">view commit &bull;</a> ramdisk: merge insignificant changes from lmy47e  
+
 **leanKernel [v2.1]() (3/16/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/17be5d523bb6b55fdc1d81263f5d54b35c0b15f2">view commit &bull;</a> ramdisk: incorporate custom rom selinux stuff  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/714af7012c19d485974bf370e57f2159132b6d56">view commit &bull;</a> Revert "power: disable sensor_ind wake source by default"  
