@@ -1,5 +1,14 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v2.3]() (3/25/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/cf0f4eb42686ae3991b1f73b540d2ac6e146689f">view commit &bull;</a> mmc: revert recent patches for better stability  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/a66c3cfd13590b270ec7a16701e4bb1029d08946">view commit &bull;</a> security: revert recent selinux patches for better stability  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c5582cd989873305ea3c92948c3e4e01ac31ce77">view commit &bull;</a> Wake gestures: enable wake gestures (app) support  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8e00698cc67a9437b77430a327f02d39e3f2885f">view commit &bull;</a> ramdisk: lkconfig changes for frequency mitigation stuff V2  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/41c11049...9314d41">view commit &bull;</a> cpufreq/thermal: frequency mitigation preventer V2  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/41c11049e02c501ac7d29826a1273a65430a0877">view commit &bull;</a> ramdisk: selinux: allow untrusted apps access to display sysfs  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e02d22b8c...c106b3838">view commit &bull;</a> cma/sps/mdss/platsmp/kgsl: Latest cherry-picks from CAF  
+
 **leanKernel [v2.2](http://forum.xda-developers.com/showpost.php?p=59621652&postcount=3542) (3/22/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/0f304d4940d5935c2888eefcbbab7d05ec3ed05e">view commit &bull;</a> Linux 3.10.72  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/958d18d430d7a339c5dcc8dcee14540a0df11351">view commit &bull;</a> ramdisk: lkconfig: add option min/max freq change prevention  
