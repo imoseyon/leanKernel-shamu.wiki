@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v2.3]() (3/25/15)**  
+**leanKernel [v2.3](http://forum.xda-developers.com/showpost.php?p=59689475&postcount=3636) (3/25/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/cf0f4eb42686ae3991b1f73b540d2ac6e146689f">view commit &bull;</a> mmc: revert recent patches for better stability  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a66c3cfd13590b270ec7a16701e4bb1029d08946">view commit &bull;</a> security: revert recent selinux patches for better stability  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c5582cd989873305ea3c92948c3e4e01ac31ce77">view commit &bull;</a> Wake gestures: enable wake gestures (app) support  
