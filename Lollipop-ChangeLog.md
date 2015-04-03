@@ -6,7 +6,7 @@
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/2d55be9...dbcde494f">view commit &bull;</a> pinctrl: fixes from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2d55be94d1b21b52d9dc9992c37d5397c9204551">view commit &bull;</a> arm: implement kexec-hardboot (by vbocek@gmail.com)  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/a2abd3d6...f4a4b77">view commit &bull;</a> vidc/spi/kgsl/dci: Various updates from CAF  
-&bull;</a> ramdisk: support CM's Sunlight Enhancement mode  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/a2abd3d6b95dbd5f5069f81ef8a74780760aca4e">view commit &bull;</a> ramdisk: support CM's Sunlight Enhancement mode  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ed44b7f85677e63f23c616119d1490979b27231b">view commit &bull;</a> thermal: fix limited_max_freq being undefined or out of range  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/630f9fddc6b071733b0d57ade673f4fa1408e86b">view commit &bull;</a> ramdisk: freq-mitig prevention must be set before thermal engine  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a52dadb33d6a168bfe390b3e262721a7a921f6a1">view commit &bull;</a> Linux 3.10.73  
