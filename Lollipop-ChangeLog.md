@@ -1,6 +1,6 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v2.4]() (4/3/15)**  
+**leanKernel [v2.4](http://forum.xda-developers.com/showpost.php?p=59870056&postcount=3768) (4/3/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ac1c4be068d428aee9c57afa409e646de745fb76">view commit &bull;</a> fs/namei.c: fix potential memory leak in path_lookupat  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/1512b73f9b99903be990187a3cc34cfc17800627">view commit &bull;</a> netfilter: xt_qtaguid: fix memory leak in seq_file handlers  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/2d55be9...dbcde494f">view commit &bull;</a> pinctrl: fixes from CAF  
