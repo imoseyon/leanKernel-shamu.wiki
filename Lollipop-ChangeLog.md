@@ -1,5 +1,16 @@
 [download](http://1drv.ms/1yYL9Ww)  
 
+**leanKernel [v2.4]() (4/3/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ac1c4be068d428aee9c57afa409e646de745fb76">view commit &bull;</a> fs/namei.c: fix potential memory leak in path_lookupat  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1512b73f9b99903be990187a3cc34cfc17800627">view commit &bull;</a> netfilter: xt_qtaguid: fix memory leak in seq_file handlers  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/2d55be9...dbcde494f">view commit &bull;</a> pinctrl: fixes from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2d55be94d1b21b52d9dc9992c37d5397c9204551">view commit &bull;</a> arm: implement kexec-hardboot (by vbocek@gmail.com)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/a2abd3d6...f4a4b77">view commit &bull;</a> vidc/spi/kgsl/dci: Various updates from CAF  
+&bull;</a> ramdisk: support CM's Sunlight Enhancement mode  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ed44b7f85677e63f23c616119d1490979b27231b">view commit &bull;</a> thermal: fix limited_max_freq being undefined or out of range  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/630f9fddc6b071733b0d57ade673f4fa1408e86b">view commit &bull;</a> ramdisk: freq-mitig prevention must be set before thermal engine  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/a52dadb33d6a168bfe390b3e262721a7a921f6a1">view commit &bull;</a> Linux 3.10.73  
+
 **leanKernel [v2.3](http://forum.xda-developers.com/showpost.php?p=59689475&postcount=3636) (3/25/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/cf0f4eb42686ae3991b1f73b540d2ac6e146689f">view commit &bull;</a> mmc: revert recent patches for better stability  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a66c3cfd13590b270ec7a16701e4bb1029d08946">view commit &bull;</a> security: revert recent selinux patches for better stability  
