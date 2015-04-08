@@ -1,4 +1,14 @@
-[download](http://1drv.ms/1yYL9Ww)  
+[download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
+
+**leanKernel [v2.5]() (4/8/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ba791b3815f5d602b2b9db1042134bba2b1b38ce">view commit &bull;</a> defconfig: enable joystick support for xbox  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/a43f067b032b53673d81fc321e346e86a6587fe7">view commit &bull;</a> ramdisk: update fku.perf.profile with recent leankernel changes  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/9a6aafe4132669b3c4b41d2bb49774afa983fd6e">view commit &bull;</a> cpufreq: if lkconfig sets maxfreq treat it as true kernel max  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/0b427c5ecea01d4858298b9c52e19ebf1f7da239">view commit &bull;</a> lkconfig: set max freq properly  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ea7a62e635a976c9b69c33f9c78b44ea6898cea7">view commit &bull;</a> msm: kgsl: prevent thermal-engine from lowering gpu frequency if full_fm is disabled  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/4e611bb5...9d4ceaea">view commit &bull;</a> cpufreq/interactive: performance improvement patches from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/1e5deb2a9...c928a5767">view commit &bull;</a> mdss: updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1e5deb2a99573e14c4b3629b14eb39fcd6b5ad17">view commit &bull;</a> sched/fair: Implement fast idling of CPUs when the system is partially loaded  
 
 **leanKernel [v2.4](http://forum.xda-developers.com/showpost.php?p=59870056&postcount=3768) (4/3/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ac1c4be068d428aee9c57afa409e646de745fb76">view commit &bull;</a> fs/namei.c: fix potential memory leak in path_lookupat  
