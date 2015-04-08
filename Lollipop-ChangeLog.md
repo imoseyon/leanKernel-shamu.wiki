@@ -1,6 +1,6 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 
-**leanKernel [v2.5]() (4/8/15)**  
+**leanKernel [v2.5](http://forum.xda-developers.com/showpost.php?p=59983498&postcount=3834) (4/8/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ba791b3815f5d602b2b9db1042134bba2b1b38ce">view commit &bull;</a> defconfig: enable joystick support for xbox  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a43f067b032b53673d81fc321e346e86a6587fe7">view commit &bull;</a> ramdisk: update fku.perf.profile with recent leankernel changes  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9a6aafe4132669b3c4b41d2bb49774afa983fd6e">view commit &bull;</a> cpufreq: if lkconfig sets maxfreq treat it as true kernel max  
