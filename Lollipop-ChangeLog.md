@@ -1,5 +1,5 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
-[pushbullet channel: imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
+pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
 **leanKernel [v2.5](http://forum.xda-developers.com/showpost.php?p=59983498&postcount=3834) (4/8/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ba791b3815f5d602b2b9db1042134bba2b1b38ce">view commit &bull;</a> defconfig: enable joystick support for xbox  
