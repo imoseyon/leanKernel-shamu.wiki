@@ -1,7 +1,7 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel [v2.6]() (4/15/15)**  
+**leanKernel [v2.6](http://forum.xda-developers.com/showpost.php?p=60139888&postcount=3949) (4/15/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/089fa6aa6f068781ad223e8877cfc1c715077468">view commit &bull;</a> Linux 3.10.74  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/200cd8e0...f94f13f07">view commit &bull;</a> utils: build: handle oc freq for msm_thermal  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/200cd8e054d9a1ed1b0263186a3597d7735bf828">view commit &bull;</a> ramdisk: custom rom compatibility and some clean-up  
