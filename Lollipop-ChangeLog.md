@@ -3,7 +3,7 @@ pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)
 
 **leanKernel [v2.6]() (4/15/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/089fa6aa6f068781ad223e8877cfc1c715077468">view commit &bull;</a> Linux 3.10.74  
-<a href="http://github.com/imoseyon/leanKernel-shamu/compare/200cd8e0...f94f13f07">view commit &bull;</a> utils: build: handle oc freq for msm_thermal
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/200cd8e0...f94f13f07">view commit &bull;</a> utils: build: handle oc freq for msm_thermal  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/200cd8e054d9a1ed1b0263186a3597d7735bf828">view commit &bull;</a> ramdisk: custom rom compatibility and some clean-up  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/4e681da9798f22f30aad7dc281ccce59d075755d">view commit &bull;</a> lowmemorykiller: enable adaptive_lmk by default  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b7435db47ece04f8d8df2cef256365de4908c89f">view commit &bull;</a> lowmemorykiller: adapt to vmpressure  
