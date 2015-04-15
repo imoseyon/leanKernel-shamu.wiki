@@ -1,6 +1,15 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.6]() (4/15/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/089fa6aa6f068781ad223e8877cfc1c715077468">view commit &bull;</a> Linux 3.10.74  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/200cd8e0...f94f13f07">view commit &bull;</a> utils: build: handle oc freq for msm_thermal
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/200cd8e054d9a1ed1b0263186a3597d7735bf828">view commit &bull;</a> ramdisk: custom rom compatibility and some clean-up  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4e681da9798f22f30aad7dc281ccce59d075755d">view commit &bull;</a> lowmemorykiller: enable adaptive_lmk by default  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b7435db47ece04f8d8df2cef256365de4908c89f">view commit &bull;</a> lowmemorykiller: adapt to vmpressure  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/00b8937d9487a9d93ca58f4b27eb3e2cc1bc7c3b">view commit &bull;</a> qcom-cpufreq: Restore CPU frequency during resume  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1bd5292cfd050c08721028126f7c4fbded0ff325">view commit &bull;</a> msm: vidc: Convert realloc to resource managed malloc to avoid memleak  
+
 **leanKernel [v2.5](http://forum.xda-developers.com/showpost.php?p=59983498&postcount=3834) (4/8/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ba791b3815f5d602b2b9db1042134bba2b1b38ce">view commit &bull;</a> defconfig: enable joystick support for xbox  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/a43f067b032b53673d81fc321e346e86a6587fe7">view commit &bull;</a> ramdisk: update fku.perf.profile with recent leankernel changes  
