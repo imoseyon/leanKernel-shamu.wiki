@@ -3,8 +3,8 @@ pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)
 
 **leanKernel [v2.7]() (4/30/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/dabf2c08...9d7d469">view commit &bull;</a> irqchip: gic/kgsl: updates from CAF  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/dabf2c08d1702c3a82811012984190804a8a29fe">view commit &bull;</a> tty: fix memleak in alloc_pid
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2e89dd8e2125614265cddcd438b764a3554d82a0">view commit &bull;</a> ramdisk: fix selinux permission for untrusted apps
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/dabf2c08d1702c3a82811012984190804a8a29fe">view commit &bull;</a> tty: fix memleak in alloc_pid  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2e89dd8e2125614265cddcd438b764a3554d82a0">view commit &bull;</a> ramdisk: fix selinux permission for untrusted apps  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/f1136b0...8de020e1b">view commit &bull;</a> CAF updates: interactive, timer, leds, rmnet, mdss & kgsl  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/5ba20d430582b65e11c13c0bc47f2fc7bf8b2327">view commit &bull;</a> Linux 3.10.75  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/aae0d8b6ea4f50ec32c98fbec50ca5947090eb62">view commit &bull;</a> ramdisk: merged in latest cm12.1 content  
