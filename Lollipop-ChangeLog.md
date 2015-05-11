@@ -1,7 +1,7 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel [v2.8]() (5/11/15)**  
+**leanKernel [v2.8](http://forum.xda-developers.com/showpost.php?p=60674566&postcount=4101) (5/11/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/6ee004adabf3da156e58933b48792cf3c6cd79ee">view commit &bull;</a> ramdisk: lkconfig: support power/performance profiles  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91da4c6b...3c51665">view commit &bull;</a> net: wireless: bcmdhd: massive update from android repo  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/e0ab13b0c33eaf23a279ad9746d367f4c967dda8">view commit &bull;</a> Linux 3.10.77  
