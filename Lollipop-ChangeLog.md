@@ -1,6 +1,13 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.8]() (5/11/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/6ee004adabf3da156e58933b48792cf3c6cd79ee">view commit &bull;</a> ramdisk: lkconfig: support power/performance profiles  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91da4c6b...3c51665">view commit &bull;</a> net: wireless: bcmdhd: massive update from android repo  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e0ab13b0c33eaf23a279ad9746d367f4c967dda8">view commit &bull;</a> Linux 3.10.77  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c15c03fb071e63614922e78aa86e0c4ffe8cd9a0">view commit &bull;</a> Linux 3.10.76  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/ca994026...ee8819b3">view commit &bull;</a> Enable CPU/IRQ specific QoS requests  
+
 **leanKernel [v2.7]() (4/30/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/dabf2c08...9d7d469">view commit &bull;</a> irqchip: gic/kgsl: updates from CAF  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/dabf2c08d1702c3a82811012984190804a8a29fe">view commit &bull;</a> tty: fix memleak in alloc_pid  
