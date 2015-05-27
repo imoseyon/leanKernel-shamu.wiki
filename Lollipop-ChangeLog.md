@@ -1,6 +1,18 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.9]() (5/27/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/514238f26b8f091af23119bcac5d92f5f7642fd2">view commit &bull;</a> ramdisk: an attempt to make it compatible with both cm and stock  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/7d88ba87d965f008b54742ea994939ee7a0ac654">view commit &bull;</a> ramdisk: merge some changes from lyz28e  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/d78d897422a528f3c36078c59ae72833e7282f6d">view commit &bull;</a> ramdisk: tweak power profiles again. Performance is now default.  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/e13feb3...f389a8b2a">view commit &bull;</a> fuse: updates from CAF  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/12e16353a99f00580f973b43e94b18042c3c7cf3">view commit &bull;</a> Linux 3.10.79  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/edf9b54cf1efce7268be448fc3348c21be7c977a">view commit &bull;</a> Linux 3.10.78  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/58af016c48a78d7683b08678093f344d3dc6434a">view commit &bull;</a> ramdisk: merged latest cm12  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/7a16b69f23250e6171b647d856d8626da33cea82">view commit &bull;</a> defconfig: enable UHID driver  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/839abb6...11e77c60">view commit &bull;</a> Updates from CAF: mdss/kgsl/thermal/vidc  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e4f9f9426e95c33a62b4384f9401754f22b8640f">view commit &bull;</a> cpufreq: custom max frequency implementation  
+
 **leanKernel [v2.8](http://forum.xda-developers.com/showpost.php?p=60674566&postcount=4101) (5/11/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/6ee004adabf3da156e58933b48792cf3c6cd79ee">view commit &bull;</a> ramdisk: lkconfig: support power/performance profiles  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/e91da4c6b...3c51665">view commit &bull;</a> net: wireless: bcmdhd: massive update from android repo  
