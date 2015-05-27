@@ -1,7 +1,7 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel [v2.9]() (5/27/15)**  
+**leanKernel [v2.9](http://forum.xda-developers.com/showpost.php?p=61003938&postcount=4244) (5/27/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/514238f26b8f091af23119bcac5d92f5f7642fd2">view commit &bull;</a> ramdisk: an attempt to make it compatible with both cm and stock  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7d88ba87d965f008b54742ea994939ee7a0ac654">view commit &bull;</a> ramdisk: merge some changes from lyz28e  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d78d897422a528f3c36078c59ae72833e7282f6d">view commit &bull;</a> ramdisk: tweak power profiles again. Performance is now default.  
