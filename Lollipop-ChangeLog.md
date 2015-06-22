@@ -1,6 +1,14 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.10]() (6/21/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/217470885af1db64a7b4a52ae1be218d45a57224">view commit &bull;</a> ramdisk: lkconfig: fix bug in selecting performance profile  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8dcbd32944c51ecb085f3f89a6ab763316cdcee5">view commit &bull;</a> Adapt Adreno idler for leanKernel  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/28be3c4ebd6270f94b6fec87077629b765e342f6">view commit &bull;</a> Linux 3.10.80  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/819f2fcf0f675779a2b0fee2210e8c713cb6b7fd">view commit &bull;</a> Merge remote-tracking branch 'remotes/origin/android-msm-shamu-3.10-m-preview'  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1c61179c884b5866e1a5c88e8c9081f041cc31ca">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-lollipop-mr1'  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/4c2e2030...5cc7ab7b">view commit &bull;</a> kgsl: update from CAF  
+
 **leanKernel [v2.9](http://forum.xda-developers.com/showpost.php?p=61003938&postcount=4244) (5/27/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/514238f26b8f091af23119bcac5d92f5f7642fd2">view commit &bull;</a> ramdisk: an attempt to make it compatible with both cm and stock  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/7d88ba87d965f008b54742ea994939ee7a0ac654">view commit &bull;</a> ramdisk: merge some changes from lyz28e  
