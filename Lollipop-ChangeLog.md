@@ -3,7 +3,7 @@ pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)
 
 **leanKernel [v2.10]() (6/21/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/217470885af1db64a7b4a52ae1be218d45a57224">view commit &bull;</a> ramdisk: lkconfig: fix bug in selecting performance profile  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8dcbd32944c51ecb085f3f89a6ab763316cdcee5">view commit &bull;</a> Adapt Adreno idler for leanKernel  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/500a5c9...656f6d9">view commit &bull;</a> Adapt Adreno idler for leanKernel  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/28be3c4ebd6270f94b6fec87077629b765e342f6">view commit &bull;</a> Linux 3.10.80  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/819f2fcf0f675779a2b0fee2210e8c713cb6b7fd">view commit &bull;</a> Merge remote-tracking branch 'remotes/origin/android-msm-shamu-3.10-m-preview'  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/1c61179c884b5866e1a5c88e8c9081f041cc31ca">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-lollipop-mr1'  
