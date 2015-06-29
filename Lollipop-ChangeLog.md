@@ -4,7 +4,7 @@ pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)
 **leanKernel [v2.10.4]() (6/29/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/42f0409bb59a2bd2eb934a3791b2abf3a9ef845d">view commit &bull;</a> defconfig: enable PARTIALRESUME  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/998a805aa681fc4ceeeeec104488689ef83db0ce">view commit &bull;</a> arm: msm: bcm: add partial resume support  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/02486e6eae23fdc853c005477888b6e14e37ecf8">view commit &bull;</a> ramdisk: merge in relevant bits from lyz28e properly for wfc  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/02486e6eae23fdc853c005477888b6e14e37ecf8">view commit &bull;</a> ramdisk: merge in relevant bits from lyz28e properly for tmobile wifi calling  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/fb1c4aac523fd4925b316c7d5758bb890d1cce55">view commit &bull;</a> defconfig: merge in some changes from m-preview  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/cdd8c42f7099e5e108bf60aab59fd9203d09e9bf">view commit &bull;</a> msm_adreno_tz: be aware of suspended state  
 
