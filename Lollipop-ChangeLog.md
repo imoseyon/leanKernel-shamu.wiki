@@ -1,6 +1,11 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.10.6]() (6/30/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/33eb882b...f2b13579">view commit &bull;</a> of/shmem: updates from android repo  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/33eb882b6e18510855867c2bb20b4b6a1c2bb871">view commit &bull;</a> ramdisk: general clean up  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/97df4e8268135d6bc79c8f08a3a5c0d07d61cf60">view commit &bull;</a> msm_adreno_tz: allow trap into trustzone in adreno idler  
+
 **leanKernel [v2.10.4]() (6/29/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/42f0409bb59a2bd2eb934a3791b2abf3a9ef845d">view commit &bull;</a> defconfig: enable PARTIALRESUME  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/998a805aa681fc4ceeeeec104488689ef83db0ce">view commit &bull;</a> arm: msm: bcm: add partial resume support  
