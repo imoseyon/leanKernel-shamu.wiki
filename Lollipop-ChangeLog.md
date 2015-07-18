@@ -1,6 +1,13 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.11]() (7/18/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4ca35b709acae12fd7b8fd39067b7723e37c9a13">view commit &bull;</a> Linux 3.10.84  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/40429dc548457556facd81da349838ff6b193a13">view commit &bull;</a> Linux 3.10.83  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c5d77b234b36d462a1803b6db2847df780b86238">view commit &bull;</a> Linux 3.10.82  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/73fae65f80301bef1dc79c32e585b5a1cdacc96e">view commit &bull;</a> Linux 3.10.81  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/213e5c29da6797d28c909329aa13ab5583d447ea">view commit &bull;</a> defconfig: disable PARTIALRESUME  
+
 **leanKernel [v2.10.6]() (6/30/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/33eb882b...f2b13579">view commit &bull;</a> of/shmem: updates from android repo  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/33eb882b6e18510855867c2bb20b4b6a1c2bb871">view commit &bull;</a> ramdisk: general clean up  
