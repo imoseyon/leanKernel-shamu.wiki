@@ -1,6 +1,10 @@
 [download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.12]() (8/7/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b3c508813245cba2da865e73824231373eb807a9">view commit &bull;</a> Linux 3.10.85
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/8cf19e71c...093e6dac">view commit &bull;</a> Merge latest android-msm-shamu-3.10-m-preview branch
+
 **leanKernel [v2.11]() (7/18/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/4ca35b709acae12fd7b8fd39067b7723e37c9a13">view commit &bull;</a> Linux 3.10.84  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/40429dc548457556facd81da349838ff6b193a13">view commit &bull;</a> Linux 3.10.83  
