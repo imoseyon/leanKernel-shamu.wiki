@@ -1,4 +1,4 @@
-[download](http://renderserver.net/devs/imoseyon/shamu/) | [mirror] (http://1drv.ms/1yYL9Ww)  
+[download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
 **leanKernel [v2.12]() (8/7/15)**  
