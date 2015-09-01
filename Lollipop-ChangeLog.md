@@ -1,6 +1,13 @@
 [download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.13]() (9/1/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/239d9ead5df0a217bb540ebf47c8246213526bd9">view commit &bull;</a> Linux 3.10.87  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/2dfc055ef77a20d674027efb6f6ea67765536230">view commit &bull;</a> bcmdhd: revert driver to lk v2.10  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/b680366...557fad0ce">view commit &bull;</a> Merge latest android-msm-shamu-3.10-m-preview branch  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/b680366d4f3abb333ff691c3d239cf7153a0b898">view commit &bull;</a> Revert "power: max17042: Enable Empty Learning feature."  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/8d316004f1bf4b4ec59c31d35f380e37ebf6805a">view commit &bull;</a> Linux 3.10.86  
+
 **leanKernel [v2.12]() (8/7/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b3c508813245cba2da865e73824231373eb807a9">view commit &bull;</a> Linux 3.10.85  
 <a href="http://github.com/imoseyon/leanKernel-shamu/compare/8cf19e71c...093e6dac">view commit &bull;</a> Merge latest android-msm-shamu-3.10-m-preview branch
