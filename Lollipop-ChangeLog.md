@@ -1,6 +1,11 @@
 [download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel [v2.14 - final]() (10/5/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e30c70199275bb345b18c436c95378ddd3e268e0">view commit &bull;</a> Linux 3.10.90  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e8fe33be274a0f4137237c3ccfb611d354afa7ae">view commit &bull;</a> Linux 3.10.89  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/fa4b2f2a75a4f12f9b2426d099557563ab7abb39">view commit &bull;</a> Linux 3.10.88  
+
 **leanKernel [v2.13]() (9/1/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/239d9ead5df0a217bb540ebf47c8246213526bd9">view commit &bull;</a> Linux 3.10.87  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2dfc055ef77a20d674027efb6f6ea67765536230">view commit &bull;</a> bcmdhd: revert driver to lk v2.10  
