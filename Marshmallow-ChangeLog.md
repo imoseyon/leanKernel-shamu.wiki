@@ -2,7 +2,6 @@
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
 **leanKernel v3.1 (10/25/15)**  
-<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c4047084206004a77ddcb7acfaccae1bf47dca34">view commit &bull;</a> ramdisk: more live selinux policy fixes including gsm app  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/6234ddd0e4ad0f86688bf9d9b471c83cb6cfb168">view commit &bull;</a> ramdisk: lkconfig: add option to configure BCL hotplug  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/526261bed9a0df01fca9a784b3c79e7347dd3505">view commit &bull;</a> power: bcl: add sysfs node to allow users to disable cpu hotplug  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/099260cdc83c906fbbaef71313cc9ddcc8797432">view commit &bull;</a> Linux 3.10.91  
