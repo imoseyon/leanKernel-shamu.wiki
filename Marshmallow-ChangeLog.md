@@ -10,6 +10,7 @@ pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/176aa79d00f98a41f2d68333cbe8134ead4b8efa">view commit &bull;</a> msm_serial_hs: release dma wakelock properly  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/9e6c1373c60d1e86712a6fd9d3d4b201f061990f">view commit &bull;</a> arm/dts: shamu: decrease reddish color at low brightness  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/96b0e42959f0c3da486340131c865079e416b2ce">view commit &bull;</a> msm: mdss: configure quickdraw support for shamu  
+
 **leanKernel v3.0 (10/18/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/fc7848c6ac3776ea98f14ba122e30723e4dd9e43">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-marshmallow' into lk-m  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/8802a32e800a34df5a380013d1d05b115db77cc1">view commit &bull;</a> ramdisk: set selinux to enforcing by default and updated sepolicy from cf  
