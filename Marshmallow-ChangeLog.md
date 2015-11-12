@@ -1,6 +1,14 @@
 [download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel v3.2 (11/13/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/01f40d2593f755884f528c957f9fcab2d5bf7cb0">view commit &bull;</a> hrtimer: Prevent stale expiry time in hrtimer_interrupt()  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/c836c9dc936cd0655782aa7088efd7723a56d336">view commit &bull;</a> mmc: sdhci-msm: Fix HW issue with power IRQ handling during reset  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/6b9c34998c1c7f2a53b636bb5f52abd63b7dfbca">view commit &bull;</a> Linux 3.10.93  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1e239bb223671312d3071708a62de20b6a7ca178">view commit &bull;</a> Linux 3.10.92  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/43f5c74b4fd8555d49456e147c360d352a38c52a">view commit &bull;</a> ramdisk: provide f2fs support  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/4f90db5420da0a2a2f9ee602daf66b09cf5f5f6e">view commit &bull;</a> arm: implement kexec-hardboot (by vbocek@gmail.com)  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1065fd00a71ebfd08542feeeb2fb6d1fbadd60ad">view commit &bull;</a> ramdisk: more selinux live policy patches  
 **leanKernel v3.1 (10/25/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/6234ddd0e4ad0f86688bf9d9b471c83cb6cfb168">view commit &bull;</a> ramdisk: lkconfig: add option to configure BCL hotplug  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/526261bed9a0df01fca9a784b3c79e7347dd3505">view commit &bull;</a> power: bcl: add sysfs node to allow users to disable cpu hotplug  
