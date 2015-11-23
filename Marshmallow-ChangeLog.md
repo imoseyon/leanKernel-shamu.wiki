@@ -1,7 +1,7 @@
 [download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel v3.2 (11/22/15)**  
+**leanKernel v3.2.7 (11/22/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/ac3cd6ab1c20dc7b3798918f0d41841ca2f69b0f">view commit &bull;</a> ramdisk: fix battery stats for Chroma and PureNexus  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/56f3b26e0e10f19b53244f99971fdb2462862b68">view commit &bull;</a> ramdisk: live policy patches for some ROMs  
 
