@@ -1,6 +1,10 @@
 [download](http://renderserver.net/?dir=devs/imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel v3.2 (11/22/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/ac3cd6ab1c20dc7b3798918f0d41841ca2f69b0f">view commit &bull;</a> ramdisk: fix battery stats for Chroma and PureNexus  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/56f3b26e0e10f19b53244f99971fdb2462862b68">view commit &bull;</a> ramdisk: live policy patches for some ROMs  
+
 **leanKernel v3.2 (11/13/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/01f40d2593f755884f528c957f9fcab2d5bf7cb0">view commit &bull;</a> hrtimer: Prevent stale expiry time in hrtimer_interrupt()  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/c836c9dc936cd0655782aa7088efd7723a56d336">view commit &bull;</a> mmc: sdhci-msm: Fix HW issue with power IRQ handling during reset  
