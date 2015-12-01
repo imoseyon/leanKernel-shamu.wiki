@@ -1,7 +1,7 @@
 [download](https://renderserver.net/browse?path=imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel v3.3 (12/1/15)** 
+**leanKernel v3.3 (12/1/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2f78afaecb16b9734cf680c77f4df5b0ea869446">view commit &bull;</a> defconfig: disable CONFIG_SYSVIPC  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5a4c160c19c489513e13f272ee7a0806bc8f9ef">view commit &bull;</a> f2fs: updated to "fix to skip shrinking extent nodes"  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/b0807195146111377b06e2a34c4642073c5ba372">view commit &bull;</a> ramdisk: handle more custom ROMs for battery stats  
