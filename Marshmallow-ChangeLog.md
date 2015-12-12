@@ -1,6 +1,13 @@
 [download](https://renderserver.net/browse?path=imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel v3.4 (12/11/15)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/d1a564d661bd01cc5704488be10c08fa14878e35">view commit &bull;</a> build: support CM 13.0 kernel builds  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/62d3b0be6362f7f747429f661fadfffab122a55a">view commit &bull;</a> Revert recent binder commits from google  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e52f199d215ac4b0717213cdbad243f390ba7287">view commit &bull;</a> Linux 3.10.94  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/061eaff0ed29c1b211e7bbbe8af0712201588cbc">view commit &bull;</a> ramdisk: merged mmb29k  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/28b8c262012951500fa7d60243ee2935c8fc36eb">view commit &bull;</a> Merge remote-tracking branch 'origin/android-msm-shamu-3.10-marshmallow-mr1' into lk-m-wip  
+
 **leanKernel v3.3 (12/1/15)**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/2f78afaecb16b9734cf680c77f4df5b0ea869446">view commit &bull;</a> defconfig: disable CONFIG_SYSVIPC  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/f5a4c160c19c489513e13f272ee7a0806bc8f9ef">view commit &bull;</a> f2fs: updated to "fix to skip shrinking extent nodes"  
