@@ -1,7 +1,7 @@
 [download](https://renderserver.net/browse?path=imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
-**leanKernel v3.4 (12/11/15)**  
+**leanKernel v3.4 (12/11/15) 6.0.1 only!**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d1a564d661bd01cc5704488be10c08fa14878e35">view commit &bull;</a> build: support CM 13.0 kernel builds  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/62d3b0be6362f7f747429f661fadfffab122a55a">view commit &bull;</a> Revert recent binder commits from google  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/e52f199d215ac4b0717213cdbad243f390ba7287">view commit &bull;</a> Linux 3.10.94  
