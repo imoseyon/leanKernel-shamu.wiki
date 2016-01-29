@@ -1,6 +1,11 @@
 [download](https://renderserver.net/browse?path=imoseyon/shamu) | [mirror] (http://1drv.ms/1yYL9Ww)  
 pushbullet channel: [imoseyon](https://www.pushbullet.com/channel?tag=imoseyon)  
 
+**leanKernel v3.5 (1/28/16)**  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/e9da94d25ea5b563fb395b546c7bb8172380156c">view commit &bull;</a> ramdisk: support systemless root  
+<a href="http://github.com/imoseyon/leanKernel-shamu/commit/1aef7f82e900eea2db43fb623c14da9d677c2bdf">view commit &bull;</a> Linux 3.10.95  
+<a href="http://github.com/imoseyon/leanKernel-shamu/compare/1484c3f3a...fb1624aa45369c158d5f656b7a43ac4f393d781c">view commit &bull;</a> Various updates from google repo  
+
 **leanKernel v3.4 (12/11/15) 6.0.1 only!**  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/d1a564d661bd01cc5704488be10c08fa14878e35">view commit &bull;</a> build: support CM 13.0 kernel builds  
 <a href="http://github.com/imoseyon/leanKernel-shamu/commit/62d3b0be6362f7f747429f661fadfffab122a55a">view commit &bull;</a> Revert recent binder commits from google  
